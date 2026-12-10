@@ -1,72 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Contatos de Guilherme Barichello: GitHub, Instagram, LinkedIn, Discord e e-mail.">
+    <meta name="theme-color" content="#241c00">
+    <title>Contato | Guilherme Barichello</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header>
         <h1>Guilherme Enrico Barichello</h1>
+        <nav aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="hobby.html">Hobbies</a></li>
+                <li><a href="conquistas.html">Conquistas</a></li>
+                <li><a href="contato.html" aria-current="page">Contato</a></li>
+            </ul>
+        </nav>
     </header>
-    <section id="contato">
-        <div class="cards">
-            <div class="container-projetos">
-                <div class="sina">
-                    <p><a href="https://github.com/Gengiscana"><img src="github.png" width="120px" height="auto"></a>
-                    </p>
-                </div>
-                <div class="sina">
-                    <p><a href="https://www.instagram.com/gincana_barichello/"><img src="instagram.png" width="150px" height="auto"></a></p>
-                </div>
-                <div class="sina">
-                    <p><a href="https://www.linkedin.com/in/guilherme-barichello-3a1332402/"><img src="linkedin.png" width="110px" height="auto"></a></p>
-                </div>
-                <div class="discord-card">
-                    <p class="discord-texto" style="color: rgb(0, 0, 0); font-size: larger;">gincana</p>
-                    <img src="discord.png" style="border-radius: 360px; height: 120px; width: auto;">
-                </div>
-                <div class="discord-card">
-                    <p class="discord-texto" style="font-family: Arial, Helvetica, sans-serif; color: rgb(0, 0, 0);">gui.barichello31@gmail.com</p>
-                    <img src="gmail.png" style="border-radius: 360px; height: 120px; width: auto;">
-                </div>
+
+    <main id="conteudo">
+        <section>
+            <h2>Vamos conversar?</h2>
+            <div class="grade">
+                <a class="card contato" href="https://github.com/Gengiscana">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    <strong>GitHub</strong>
+                    <span>Gengiscana</span>
+                </a>
+                <a class="card contato" href="https://www.instagram.com/gincana_barichello/">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    <strong>Instagram</strong>
+                    <span>@gincana_barichello</span>
+                </a>
+                <a class="card contato" href="https://www.linkedin.com/in/guilherme-barichello-3a1332402/">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    <strong>LinkedIn</strong>
+                    <span>guilherme-barichello</span>
+                </a>
+                <button class="card contato" type="button" data-copiar="gincana">
+                    <i class="fa-brands fa-discord" aria-hidden="true"></i>
+                    <strong>Discord</strong>
+                    <span>gincana (clique para copiar)</span>
+                </button>
+                <a class="card contato" href="mailto:gui.barichello31@gmail.com">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <strong>E-mail</strong>
+                    <span>gui.barichello31@gmail.com</span>
+                </a>
             </div>
-        </div>
-    </section>
-    <a href="index.html">
-        <div class="cards">
-            <div class="card-retorno">
-                <p>Retorne</p>
-            </div>
-        </div>
-    </a>
-    <div id="loader-overlay" class="loader-overlay">
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
+        </section>
+    </main>
+
+    <div class="voltar">
+        <a class="botao" href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Voltar ao início</a>
     </div>
 
-    <script>
-        document.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
-                const destino = link.getAttribute('href');
-
-                document.getElementById('loader-overlay').classList.add('ativo');
-
-                setTimeout(() => {
-                    window.location.href = destino;
-                }, 1200);
-            });
-        });
-    </script>
+    <footer>
+        <p>© 2026 Guilherme Enrico Barichello</p>
+    </footer>
 </body>
 
 </html>

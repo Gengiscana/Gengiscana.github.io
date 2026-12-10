@@ -1,85 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Cursos concluídos, cursos em andamento, conhecimentos e certificados de Guilherme Barichello.">
+    <meta name="theme-color" content="#241c00">
+    <title>Formação | Guilherme Barichello</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header>
-        <h1>
-            <center>Guilherme Enrico Barichello</center>
-        </h1>
+        <h1>Guilherme Enrico Barichello</h1>
+        <nav aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="formacao.html" aria-current="page">Formação</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="hobby.html">Hobbies</a></li>
+                <li><a href="conquistas.html">Conquistas</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
     </header>
-    <section id="formação" style="margin: 75px;">
-        <div class="container">
+
+    <main id="conteudo">
+        <section>
             <h2>Formações</h2>
-            <div class="cards">
-                <div class="card">
-                    <h3><ins>Cursos concluidos</ins></h3>
-                    <p><br></p>
-                    <p>Lógica de Programação e Algoritmos</p>
-                    <p>Levantamento de Requisitos</p>
-                    <p>Arquitetura de Redes com IOT</p>
-                    <p>Sistemas Operacionais</p>
-                    <p>Administração de Sistemas Service Now</p>
-                </div>
-                <div class="card">
-                    <h3><ins>Cursos em andamento</ins></h3>
-                    <p><br></p>
-                    <p>Banco de Dados</p>
-                    <p>Linguagem de Marcação</p>
-                    <p>Programação Back-End</p>
-                    <p>Projetos de Software</p>
-                </div>
-                <div class="card">
-                    <h3><ins>Conhecimentos</ins></h3>
-                    <p><br></p>
-                    <p>Matemática Intermediária</p>
-                    <p>Linguagem C (fundamentos)</p>
-                    <p>Excel (fundamentos)</p>
-                    <p>Word (fundamentos)</p>
-                    <p>Criação de Wireframes</p>
-                    <p>Criação de DCU</p>
-                    <p>Inglês Intermediário</p>
-                </div>
+            <div class="grade">
+                <article class="card lista">
+                    <h3><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Cursos concluídos</h3>
+                    <ul>
+                    <li>Lógica de Programação e Algoritmos</li>
+                    <li>Levantamento de Requisitos</li>
+                    <li>Arquitetura de Redes com IoT</li>
+                    <li>Sistemas Operacionais</li>
+                    <li>Administração de Sistemas ServiceNow</li>
+                    </ul>
+                </article>
+                <article class="card lista">
+                    <h3><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> Cursos em andamento</h3>
+                    <ul>
+                    <li>Banco de Dados</li>
+                    <li>Linguagem de Marcação</li>
+                    <li>Programação Back-End</li>
+                    <li>Projetos de Software</li>
+                    </ul>
+                </article>
+                <article class="card lista">
+                    <h3><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Conhecimentos</h3>
+                    <ul>
+                    <li>Matemática Intermediária</li>
+                    <li>Linguagem C (fundamentos)</li>
+                    <li>Excel (fundamentos)</li>
+                    <li>Word (fundamentos)</li>
+                    <li>Criação de Wireframes</li>
+                    <li>Criação de DCU</li>
+                    <li>Inglês Intermediário</li>
+                    </ul>
+                </article>
             </div>
-        </div>
-    </section>
-    <a href="index.html">
-        <div class="cards">
-            <div class="card-retorno">
-                <p>Retorne</p>
+        </section>
+
+        <section>
+            <h2>Certificados</h2>
+            <p>Cursos abertos da plataforma Aprenda Mais, do Instituto Federal do Rio Grande do Sul. Clique para ampliar.</p>
+            <div class="grade certificados">
+                <figure class="card certificado" data-zoom>
+                    <img src="img/certificado-quimica.webp" alt="Certificado do curso de Química, 40 horas, plataforma Aprenda Mais" loading="lazy">
+                    <p>Química · 40 h · maio de 2026</p>
+                </figure>
+                <figure class="card certificado" data-zoom>
+                    <img src="img/certificado-quimica-ambiental.webp" alt="Certificado do curso de Química Ambiental, 30 horas, plataforma Aprenda Mais" loading="lazy">
+                    <p>Química Ambiental · 30 h · novembro de 2026</p>
+                </figure>
             </div>
-        </div>
-    </a>
-    <div id="loader-overlay" class="loader-overlay">
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
+        </section>
+    </main>
+
+    <div class="voltar">
+        <a class="botao" href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Voltar ao início</a>
     </div>
 
-    <script>
-        document.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
-                const destino = link.getAttribute('href');
-
-                document.getElementById('loader-overlay').classList.add('ativo');
-
-                setTimeout(() => {
-                    window.location.href = destino;
-                }, 1200);
-            });
-        });
-    </script>
+    <footer>
+        <p>© 2026 Guilherme Enrico Barichello</p>
+    </footer>
 </body>
 
 </html>

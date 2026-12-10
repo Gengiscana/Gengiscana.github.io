@@ -1,56 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Quem é Guilherme Enrico Barichello: estudante de Desenvolvimento de Sistemas no SESI.">
+    <meta name="theme-color" content="#241c00">
+    <title>Sobre Mim | Guilherme Barichello</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header>
         <h1>Guilherme Enrico Barichello</h1>
+        <nav aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html" aria-current="page">Sobre</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="hobby.html">Hobbies</a></li>
+                <li><a href="conquistas.html">Conquistas</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
     </header>
-    <section style="margin: 200px;">
-        <div class="container">
+
+    <main id="conteudo">
+        <section>
             <div class="sobre-mim">
-                <img src="aura.webp" class="foto-perfil">
-                <div class="sobre-informacoes">
+                <img class="foto-perfil" src="img/perfil.webp" alt="Guilherme sentado em uma pedra durante uma trilha">
+                <div class="sobre-texto">
                     <h2>Sobre Mim</h2>
-                    <p style="font-size: larger;">Turma de Desenvolvimento de Sistemas - 2° Semestre - SESI</p>
+                    <p>Sou estudante da turma de Desenvolvimento de Sistemas (2º semestre) do SESI.</p>
+                    <p>Gosto de lógica, matemática e de transformar ideias em projetos. Já participei de olimpíadas
+                        como a OBA e o Canguru de Matemática e, hoje, estudo banco de dados e programação back-end.</p>
+                    <ul class="etiquetas">
+                        <li class="etiqueta">JavaScript</li>
+                        <li class="etiqueta">Linguagem C</li>
+                        <li class="etiqueta">Node.js</li>
+                        <li class="etiqueta">MySQL</li>
+                        <li class="etiqueta">HTML e CSS</li>
+                    </ul>
                 </div>
             </div>
-        </div>
-    </section>
-    <a href="index.html">
-        <div class="cards">
-            <div class="card-retorno">
-                <p>Retorne</p>
-            </div>
-        </div>
-    </a>
-    <div id="loader-overlay" class="loader-overlay">
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
+        </section>
+    </main>
+
+    <div class="voltar">
+        <a class="botao" href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Voltar ao início</a>
     </div>
 
-    <script>
-        document.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
-                const destino = link.getAttribute('href');
-
-                document.getElementById('loader-overlay').classList.add('ativo');
-
-                setTimeout(() => {
-                    window.location.href = destino;
-                }, 1200);
-            });
-        });
-    </script>
+    <footer>
+        <p>© 2026 Guilherme Enrico Barichello</p>
+    </footer>
 </body>
+
 </html>

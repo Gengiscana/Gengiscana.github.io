@@ -1,81 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Hobbies de Guilherme Barichello: jogos, leitura, RPG, Muay Thai e música.">
+    <meta name="theme-color" content="#241c00">
+    <title>Hobbies | Guilherme Barichello</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header>
-        <h1>
-            <center>Guilherme Enrico Barichello</center>
-        </h1>
+        <h1>Guilherme Enrico Barichello</h1>
+        <nav aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="hobby.html" aria-current="page">Hobbies</a></li>
+                <li><a href="conquistas.html">Conquistas</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
     </header>
-    <section id="hobbies">
-        <div class="container">
+
+    <main id="conteudo">
+        <section>
             <h2>Meus Hobbies</h2>
-            <div class="hobby">
-                <i class="fa-solid fa-gamepad"></i>
-                <h3>Jogar</h3>
-                <p>Adoro video-game, tanto jogos de FPS como os de estratégia.</p>
+            <div class="grade grade-larga">
+                <article class="card hobby">
+                    <i class="fa-solid fa-gamepad" aria-hidden="true"></i>
+                    <div>
+                        <h3>Jogar</h3>
+                        <p>Adoro videogame, tanto jogos de FPS quanto de estratégia.</p>
+                    </div>
+                </article>
+                <article class="card hobby">
+                    <i class="fa-solid fa-book" aria-hidden="true"></i>
+                    <div>
+                        <h3>Ler</h3>
+                        <p>Gosto de ler vários tipos de obra: mangás, manhwas, literatura clássica, novels e mais.</p>
+                    </div>
+                </article>
+                <article class="card hobby">
+                    <i class="fa-solid fa-dice" aria-hidden="true"></i>
+                    <div>
+                        <h3>RPG</h3>
+                        <p>Gosto de jogar RPG. Interpretar personagens é sempre divertido, e mestrar também.</p>
+                    </div>
+                </article>
+                <article class="card hobby">
+                    <i class="fa-solid fa-hand-back-fist" aria-hidden="true"></i>
+                    <div>
+                        <h3>Luta</h3>
+                        <p>Por mais que esteja parado atualmente, lutar Muay Thai sempre foi algo de que gostei.</p>
+                    </div>
+                </article>
+                <article class="card hobby">
+                    <i class="fa-solid fa-music" aria-hidden="true"></i>
+                    <div>
+                        <h3>Música</h3>
+                        <p>Adoro escutar música, tanto rock quanto músicas ocidentais. Uma das minhas cantoras favoritas é a Mili.</p>
+                    </div>
+                </article>
             </div>
-            <div class="hobby">
-                <i class="fa-solid fa-book"></i>
-                <h3>Ler</h3>
-                <p>Gosto de ler vários tipo de obras, como mangás, manhwas, literatura clássica, novel, etc.</p>
-            </div>
-            <div class="hobby">
-                <i class="fa-solid fa-dice"></i>
-                <h3>RPG</h3>
-                <p>Gosto de jogar RPG, interpretar personagens sempre é divertido, e mestrar também.</p>
-            </div>
-            <div class="hobby">
-                <i class="fa-solid fa-hand-back-fist"></i>
-                <h3>Luta</h3>
-                <p>Por mais que esteja parado atualmente, lutar Muay Thai sempre foi algo que gostei de fazer.</p>
-            </div>
-            <div class="hobby">
-                <i class="fa-solid fa-music"></i>
-                <h3>Música</h3>
-                <p>Adoro escutar música, tanto rock quanto músicas do ocidente. Umas das minhas cantoras favorita é a
-                    Mili</p>
-            </div>
-        </div>
-    </section>
-    <a href="index.html">
-        <div class="cards">
-            <div class="card-retorno">
-                <p>Retorne</p>
-            </div>
-        </div>
-    </a>
-    <div id="loader-overlay" class="loader-overlay">
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
-        <span class="particle"></span>
+        </section>
+    </main>
+
+    <div class="voltar">
+        <a class="botao" href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Voltar ao início</a>
     </div>
 
-    <script>
-        document.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
-                const destino = link.getAttribute('href');
-
-                document.getElementById('loader-overlay').classList.add('ativo');
-
-                setTimeout(() => {
-                    window.location.href = destino;
-                }, 1200);
-            });
-        });
-    </script>
+    <footer>
+        <p>© 2026 Guilherme Enrico Barichello</p>
+    </footer>
 </body>
 
 </html>
